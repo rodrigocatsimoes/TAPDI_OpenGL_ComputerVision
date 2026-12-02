@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+
+
+<geexlab>
+	
+  <window name="win3d01" title="VK_NV_mesh_shader - Meshlets" 
+          width="1280" height="720" resizable="1" menubar="1" 
+          vsync="0" renderer_type="Vulkan2" gpu_index="0" />
+  
+  <script name="init_scene" run_mode="INIT" filename="init.lua" />
+
+	<script name="update_scene" run_mode="FRAME" filename="frame.lua" livecoding="1" />
+	
+	<script name="terminate_scene" run_mode="TERMINATE" filename="terminate.lua" />
+
+	<script name="resize_scene" run_mode="SIZE" filename="size.lua" />
+  
+</geexlab>

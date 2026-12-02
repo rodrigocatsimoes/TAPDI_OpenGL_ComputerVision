@@ -1,0 +1,10 @@
+import pyopencl as cl
+import numpy as np
+import cv2 as cv
+img = cv.imread("C:/Users/guibe/Documents/TAPDI/pratica6/Picture1.png")
+
+img_array = np.asarray(img)
+imgout = np.zeros_like(img_array)
+
+if img is None:
+    print("Image not found or unable to open.")

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+
+<geexlab>
+
+
+  <window name="win3d01" title="Vulkan - Stress Test" 
+          width="1280" height="720"
+          gpu_index="0"
+          renderer_type="Vulkan2" vsync="0" />
+  
+
+  
+
+	<script name="init_scene" run_mode="INIT" filename="init.lua" />
+	
+
+
+	<script name="update_scene" run_mode="FRAME" filename="frame.lua" livecoding="1" />
+
+
+
+	
+	<script name="terminate_scene" run_mode="TERMINATE" >
+		<raw_data><![CDATA[	
+
+--gh_gpu_buffer.unmap(ub1)
+
+		]]></raw_data>
+	</script> 
+	
+	
+
+
+	<script name="resize_scene" run_mode="SIZE" >
+		<raw_data><![CDATA[	
+winW, winH = gh_window.getsize(0)
+
+
+		]]></raw_data>
+	</script> 
+  
+
+
+</geexlab>

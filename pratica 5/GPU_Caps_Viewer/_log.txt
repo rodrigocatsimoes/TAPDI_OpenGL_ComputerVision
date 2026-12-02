@@ -1,0 +1,412 @@
+18:47:14 | 0 >> GPU Caps Viewer 1.64.3.0 startup...
+18:47:14 | 1 >> New GPU Shark: https://www.geeks3d.com/gpushark/
+18:47:14 | 2 >> Discord server: https://www.geeks3d.com/discord/
+18:47:14 | 3 >> [SGX] - SGX (host app: GPU Caps Viewer) 0.3.2.0 initialization in progress...
+18:47:14 | 4 >> [SGX] - (C)2015-2023 Geeks3D - https://www.geeks3d.com/geexlab/
+18:47:14 | 5 >> [SGX] - [stb] STB image loader. Supported formats: *.JPEG, *.PNG, *.TGA, *.BMP, *.PSD, *.GIF, *.HDR, *.PIC
+18:47:14 | 6 >> [SGX] - [tinyexr] EXR image loader.
+18:47:14 | 7 >> [SGX] - [lib3ds] Lib3ds loader (core plugin).
+18:47:14 | 8 >> [SGX] - [ObjLoaderV1] OBJ 3D loader (core plugin).
+18:47:14 | 9 >> [SGX] - [ObjLoaderV2] OBJ loader based on Tiny OBJ Loader (core plugin).
+18:47:14 | 10 >> [SGX] - [STL] STL (StereoLithography) 3D loader (core plugin).
+18:47:14 | 11 >> [SGX] - [glTF] glTF 3D loader (core plugin).
+18:47:14 | 12 >> [SGX] - [SQLite3] SQLite3 version 3.50.4
+18:47:14 | 13 >> [SGX] - GraphX Core 0.60.0.0 (codename: Dirac) initialization ok.
+18:47:14 | 14 >> [SGX] - Plugin search path: C:\Users\gui\Documents\TAPDI\pratica5\GPU_Caps_Viewer\plugins/
+18:47:14 | 15 >> [SGX] - SGX initialized OK.
+18:47:14 | 16 >> [SGX] - Plugin search path: C:\Users\gui\Documents\TAPDI\pratica5\GPU_Caps_Viewer\gxcplugins/
+18:47:14 | 17 >> [SGX] - [GpuMonitor] Operating system detected: Windows 11 build 26100
+18:47:14 | 18 >> [SGX] - [GpuMonitor] NV/R530+: physical GPU(s): 1 - logical GPU(s): 1
+18:47:14 | 19 >> [SGX] - [GpuMonitor] Num GPUs detected: 2
+18:47:14 | 20 >> [SGX] - [GpuMonitor] > GPU0
+18:47:14 | 21 >> [SGX] - [GpuMonitor]   - name: NVIDIA GeForce RTX 3060
+18:47:14 | 22 >> [SGX] - [GpuMonitor]   - PCI codes: 0x10DE-0x2504
+18:47:14 | 23 >> [SGX] - [GpuMonitor]   - Bus ID: 5
+18:47:14 | 24 >> [SGX] - [GpuMonitor]   - VBIOS: 94.06.2f.00.7e
+18:47:14 | 25 >> [SGX] - [GpuMonitor]   - core temperature: 56 degC
+18:47:14 | 26 >> [SGX] - [GpuMonitor]   - driver: 581.29
+18:47:14 | 27 >> [SGX] - [GpuMonitor] > GPU1
+18:47:14 | 28 >> [SGX] - [GpuMonitor]   - name: Parsec Virtual Display Adapter
+18:47:14 | 29 >> [SGX] - [GpuMonitor]   - PCI codes: 0x1CEE5-0x110D5559
+18:47:14 | 30 >> [SGX] - [GpuMonitor]   - driver: 0.45.0.0 (1-25-2024)
+18:47:14 | 31 >> [SGX] - Plugin plugin_gxc_gpumon_x32.dll successfully loaded
+18:47:14 | 32 >> - DEV 0 - DeviceID: PCI\VEN_10DE&DEV_2504&SUBSYS_263019DA&REV_A1
+18:47:14 | 33 >> - DEV 0 - DeviceName: \\.\DISPLAY1
+18:47:14 | 34 >> - DEV 0 - DeviceString: NVIDIA GeForce RTX 3060
+18:47:14 | 35 >> - DEV 0 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{CE60910F-F256-11EF-A0A6-BEE9735EB4E0}\0000
+18:47:14 | 36 >> - DEV 1 - DeviceID: PCI\VEN_10DE&DEV_2504&SUBSYS_263019DA&REV_A1
+18:47:14 | 37 >> - DEV 1 - DeviceName: \\.\DISPLAY2
+18:47:14 | 38 >> - DEV 1 - DeviceString: NVIDIA GeForce RTX 3060
+18:47:14 | 39 >> - DEV 1 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{CE60910F-F256-11EF-A0A6-BEE9735EB4E0}\0001
+18:47:14 | 40 >> - DEV 2 - DeviceID: PCI\VEN_10DE&DEV_2504&SUBSYS_263019DA&REV_A1
+18:47:14 | 41 >> - DEV 2 - DeviceName: \\.\DISPLAY3
+18:47:14 | 42 >> - DEV 2 - DeviceString: NVIDIA GeForce RTX 3060
+18:47:14 | 43 >> - DEV 2 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{CE60910F-F256-11EF-A0A6-BEE9735EB4E0}\0002
+18:47:14 | 44 >> - DEV 3 - DeviceID: PCI\VEN_10DE&DEV_2504&SUBSYS_263019DA&REV_A1
+18:47:14 | 45 >> - DEV 3 - DeviceName: \\.\DISPLAY4
+18:47:14 | 46 >> - DEV 3 - DeviceString: NVIDIA GeForce RTX 3060
+18:47:14 | 47 >> - DEV 3 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{CE60910F-F256-11EF-A0A6-BEE9735EB4E0}\0003
+18:47:14 | 48 >> - DEV 4 - DeviceID: Root\Parsec\VDA
+18:47:14 | 49 >> - DEV 4 - DeviceName: \\.\DISPLAY5
+18:47:14 | 50 >> - DEV 4 - DeviceString: Parsec Virtual Display Adapter
+18:47:14 | 51 >> - DEV 4 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{EE1F153F-7E8F-11F0-A0E1-C87F54945EE1}\0000
+18:47:14 | 52 >> - DEV 5 - DeviceID: Root\Parsec\VDA
+18:47:14 | 53 >> - DEV 5 - DeviceName: \\.\DISPLAY6
+18:47:14 | 54 >> - DEV 5 - DeviceString: Parsec Virtual Display Adapter
+18:47:14 | 55 >> - DEV 5 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{EE1F153F-7E8F-11F0-A0E1-C87F54945EE1}\0001
+18:47:14 | 56 >> - DEV 6 - DeviceID: Root\Parsec\VDA
+18:47:14 | 57 >> - DEV 6 - DeviceName: \\.\DISPLAY7
+18:47:14 | 58 >> - DEV 6 - DeviceString: Parsec Virtual Display Adapter
+18:47:14 | 59 >> - DEV 6 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{EE1F153F-7E8F-11F0-A0E1-C87F54945EE1}\0002
+18:47:14 | 60 >> - DEV 7 - DeviceID: Root\Parsec\VDA
+18:47:14 | 61 >> - DEV 7 - DeviceName: \\.\DISPLAY8
+18:47:14 | 62 >> - DEV 7 - DeviceString: Parsec Virtual Display Adapter
+18:47:14 | 63 >> - DEV 7 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{EE1F153F-7E8F-11F0-A0E1-C87F54945EE1}\0003
+18:47:14 | 64 >> - DEV 8 - DeviceID: Root\Parsec\VDA
+18:47:14 | 65 >> - DEV 8 - DeviceName: \\.\DISPLAY9
+18:47:14 | 66 >> - DEV 8 - DeviceString: Parsec Virtual Display Adapter
+18:47:14 | 67 >> - DEV 8 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{EE1F153F-7E8F-11F0-A0E1-C87F54945EE1}\0004
+18:47:14 | 68 >> - DEV 9 - DeviceID: Root\Parsec\VDA
+18:47:14 | 69 >> - DEV 9 - DeviceName: \\.\DISPLAY10
+18:47:14 | 70 >> - DEV 9 - DeviceString: Parsec Virtual Display Adapter
+18:47:14 | 71 >> - DEV 9 - DeviceKey: \Registry\Machine\System\CurrentControlSet\Control\Video\{EE1F153F-7E8F-11F0-A0E1-C87F54945EE1}\0005
+18:47:14 | 72 >> Found 1 OpenCL-capable platform.
+18:47:14 | 73 >> CL_PLATFORM_VERSION => OpenCL 3.0 CUDA 13.0.84
+18:47:14 | 74 >> Found 1 OpenCL-capable devices for platform NVIDIA CUDA.
+18:47:14 | 75 >> - CL_DEVICE_NAME => NVIDIA GeForce RTX 3060
+18:47:14 | 76 >>     CL_DEVICE_VENDOR => NVIDIA Corporation
+18:47:14 | 77 >>     CL_DEVICE_VERSION => OpenCL 3.0 CUDA
+18:47:14 | 78 >>     CL_DEVICE_PCI_BUS_ID_NV => 5
+18:47:14 | 79 >> Vulkan - instance extensions: 19
+18:47:14 | 80 >> Vulkan - 1/ VK_KHR_device_group_creation (spec version: 1)
+18:47:14 | 81 >> Vulkan - 2/ VK_KHR_display (spec version: 23)
+18:47:14 | 82 >> Vulkan - 3/ VK_KHR_external_fence_capabilities (spec version: 1)
+18:47:14 | 83 >> Vulkan - 4/ VK_KHR_external_memory_capabilities (spec version: 1)
+18:47:14 | 84 >> Vulkan - 5/ VK_KHR_external_semaphore_capabilities (spec version: 1)
+18:47:14 | 85 >> Vulkan - 6/ VK_KHR_get_display_properties2 (spec version: 1)
+18:47:14 | 86 >> Vulkan - 7/ VK_KHR_get_physical_device_properties2 (spec version: 2)
+18:47:14 | 87 >> Vulkan - 8/ VK_KHR_get_surface_capabilities2 (spec version: 1)
+18:47:14 | 88 >> Vulkan - 9/ VK_KHR_surface (spec version: 25)
+18:47:14 | 89 >> Vulkan - 10/ VK_KHR_surface_protected_capabilities (spec version: 1)
+18:47:14 | 90 >> Vulkan - 11/ VK_KHR_win32_surface (spec version: 6)
+18:47:14 | 91 >> Vulkan - 12/ VK_EXT_debug_report (spec version: 10)
+18:47:14 | 92 >> Vulkan - 13/ VK_EXT_debug_utils (spec version: 2)
+18:47:14 | 93 >> Vulkan - 14/ VK_EXT_direct_mode_display (spec version: 1)
+18:47:14 | 94 >> Vulkan - 15/ VK_EXT_surface_maintenance1 (spec version: 1)
+18:47:14 | 95 >> Vulkan - 16/ VK_EXT_swapchain_colorspace (spec version: 5)
+18:47:14 | 96 >> Vulkan - 17/ VK_NV_external_memory_capabilities (spec version: 1)
+18:47:14 | 97 >> Vulkan - 18/ VK_KHR_portability_enumeration (spec version: 1)
+18:47:14 | 98 >> Vulkan - 19/ VK_LUNARG_direct_driver_loading (spec version: 1)
+18:47:14 | 99 >> Vulkan - # devices: 1
+18:47:14 | 100 >> Vulkan - [ Device 1 ]--------------------------------------
+18:47:14 | 101 >> Vulkan -   device name: NVIDIA GeForce RTX 3060
+18:47:14 | 102 >> Vulkan -   deviceID: 10DE-2504
+18:47:14 | 103 >> Vulkan -   driver version: 2437365760
+18:47:14 | 104 >> Vulkan -   API version: 1.4.312
+18:47:14 | 105 >> Vulkan -   NVIDIA driver version: 581.29
+18:47:14 | 106 >> Vulkan -   device type: VK_PHYSICAL_DEVICE_TYPE_DISCRETE_GPU
+18:47:14 | 107 >> Vulkan - device extensions: 234
+18:47:14 | 108 >> Vulkan - 1/ VK_KHR_16bit_storage (spec version: 1)
+18:47:14 | 109 >> Vulkan - 2/ VK_KHR_8bit_storage (spec version: 1)
+18:47:14 | 110 >> Vulkan - 3/ VK_KHR_bind_memory2 (spec version: 1)
+18:47:14 | 111 >> Vulkan - 4/ VK_KHR_buffer_device_address (spec version: 1)
+18:47:14 | 112 >> Vulkan - 5/ VK_KHR_calibrated_timestamps (spec version: 1)
+18:47:14 | 113 >> Vulkan - 6/ VK_KHR_compute_shader_derivatives (spec version: 1)
+18:47:14 | 114 >> Vulkan - 7/ VK_KHR_cooperative_matrix (spec version: 2)
+18:47:14 | 115 >> Vulkan - 8/ VK_KHR_copy_commands2 (spec version: 1)
+18:47:14 | 116 >> Vulkan - 9/ VK_KHR_create_renderpass2 (spec version: 1)
+18:47:14 | 117 >> Vulkan - 10/ VK_KHR_dedicated_allocation (spec version: 3)
+18:47:14 | 118 >> Vulkan - 11/ VK_KHR_depth_clamp_zero_one (spec version: 1)
+18:47:14 | 119 >> Vulkan - 12/ VK_KHR_depth_stencil_resolve (spec version: 1)
+18:47:14 | 120 >> Vulkan - 13/ VK_KHR_descriptor_update_template (spec version: 1)
+18:47:14 | 121 >> Vulkan - 14/ VK_KHR_device_group (spec version: 4)
+18:47:14 | 122 >> Vulkan - 15/ VK_KHR_draw_indirect_count (spec version: 1)
+18:47:14 | 123 >> Vulkan - 16/ VK_KHR_driver_properties (spec version: 1)
+18:47:14 | 124 >> Vulkan - 17/ VK_KHR_dynamic_rendering (spec version: 1)
+18:47:14 | 125 >> Vulkan - 18/ VK_KHR_dynamic_rendering_local_read (spec version: 1)
+18:47:14 | 126 >> Vulkan - 19/ VK_KHR_external_fence (spec version: 1)
+18:47:14 | 127 >> Vulkan - 20/ VK_KHR_external_fence_win32 (spec version: 1)
+18:47:14 | 128 >> Vulkan - 21/ VK_KHR_external_memory (spec version: 1)
+18:47:14 | 129 >> Vulkan - 22/ VK_KHR_external_memory_win32 (spec version: 1)
+18:47:14 | 130 >> Vulkan - 23/ VK_KHR_external_semaphore (spec version: 1)
+18:47:14 | 131 >> Vulkan - 24/ VK_KHR_external_semaphore_win32 (spec version: 1)
+18:47:14 | 132 >> Vulkan - 25/ VK_KHR_format_feature_flags2 (spec version: 2)
+18:47:14 | 133 >> Vulkan - 26/ VK_KHR_fragment_shader_barycentric (spec version: 1)
+18:47:14 | 134 >> Vulkan - 27/ VK_KHR_fragment_shading_rate (spec version: 2)
+18:47:14 | 135 >> Vulkan - 28/ VK_KHR_get_memory_requirements2 (spec version: 1)
+18:47:14 | 136 >> Vulkan - 29/ VK_KHR_global_priority (spec version: 1)
+18:47:14 | 137 >> Vulkan - 30/ VK_KHR_image_format_list (spec version: 1)
+18:47:14 | 138 >> Vulkan - 31/ VK_KHR_imageless_framebuffer (spec version: 1)
+18:47:14 | 139 >> Vulkan - 32/ VK_KHR_index_type_uint8 (spec version: 1)
+18:47:14 | 140 >> Vulkan - 33/ VK_KHR_line_rasterization (spec version: 1)
+18:47:14 | 141 >> Vulkan - 34/ VK_KHR_load_store_op_none (spec version: 1)
+18:47:14 | 142 >> Vulkan - 35/ VK_KHR_maintenance1 (spec version: 2)
+18:47:14 | 143 >> Vulkan - 36/ VK_KHR_maintenance2 (spec version: 1)
+18:47:14 | 144 >> Vulkan - 37/ VK_KHR_maintenance3 (spec version: 1)
+18:47:14 | 145 >> Vulkan - 38/ VK_KHR_maintenance4 (spec version: 2)
+18:47:14 | 146 >> Vulkan - 39/ VK_KHR_maintenance5 (spec version: 1)
+18:47:14 | 147 >> Vulkan - 40/ VK_KHR_maintenance6 (spec version: 1)
+18:47:14 | 148 >> Vulkan - 41/ VK_KHR_maintenance7 (spec version: 1)
+18:47:14 | 149 >> Vulkan - 42/ VK_KHR_maintenance8 (spec version: 1)
+18:47:14 | 150 >> Vulkan - 43/ VK_KHR_map_memory2 (spec version: 1)
+18:47:14 | 151 >> Vulkan - 44/ VK_KHR_multiview (spec version: 1)
+18:47:14 | 152 >> Vulkan - 45/ VK_KHR_pipeline_binary (spec version: 1)
+18:47:14 | 153 >> Vulkan - 46/ VK_KHR_pipeline_executable_properties (spec version: 1)
+18:47:14 | 154 >> Vulkan - 47/ VK_KHR_pipeline_library (spec version: 1)
+18:47:14 | 155 >> Vulkan - 48/ VK_KHR_present_id (spec version: 1)
+18:47:14 | 156 >> Vulkan - 49/ VK_KHR_present_wait (spec version: 1)
+18:47:14 | 157 >> Vulkan - 50/ VK_KHR_push_descriptor (spec version: 2)
+18:47:14 | 158 >> Vulkan - 51/ VK_KHR_relaxed_block_layout (spec version: 1)
+18:47:14 | 159 >> Vulkan - 52/ VK_KHR_sampler_mirror_clamp_to_edge (spec version: 3)
+18:47:14 | 160 >> Vulkan - 53/ VK_KHR_sampler_ycbcr_conversion (spec version: 14)
+18:47:14 | 161 >> Vulkan - 54/ VK_KHR_separate_depth_stencil_layouts (spec version: 1)
+18:47:14 | 162 >> Vulkan - 55/ VK_KHR_shader_atomic_int64 (spec version: 1)
+18:47:14 | 163 >> Vulkan - 56/ VK_KHR_shader_bfloat16 (spec version: 1)
+18:47:14 | 164 >> Vulkan - 57/ VK_KHR_shader_clock (spec version: 1)
+18:47:14 | 165 >> Vulkan - 58/ VK_KHR_shader_draw_parameters (spec version: 1)
+18:47:14 | 166 >> Vulkan - 59/ VK_KHR_shader_expect_assume (spec version: 1)
+18:47:14 | 167 >> Vulkan - 60/ VK_KHR_shader_float16_int8 (spec version: 1)
+18:47:14 | 168 >> Vulkan - 61/ VK_KHR_shader_float_controls (spec version: 4)
+18:47:14 | 169 >> Vulkan - 62/ VK_KHR_shader_float_controls2 (spec version: 1)
+18:47:14 | 170 >> Vulkan - 63/ VK_KHR_shader_integer_dot_product (spec version: 1)
+18:47:14 | 171 >> Vulkan - 64/ VK_KHR_shader_maximal_reconvergence (spec version: 1)
+18:47:14 | 172 >> Vulkan - 65/ VK_KHR_shader_non_semantic_info (spec version: 1)
+18:47:14 | 173 >> Vulkan - 66/ VK_KHR_shader_quad_control (spec version: 1)
+18:47:14 | 174 >> Vulkan - 67/ VK_KHR_shader_relaxed_extended_instruction (spec version: 1)
+18:47:14 | 175 >> Vulkan - 68/ VK_KHR_shader_subgroup_extended_types (spec version: 1)
+18:47:14 | 176 >> Vulkan - 69/ VK_KHR_shader_subgroup_rotate (spec version: 2)
+18:47:14 | 177 >> Vulkan - 70/ VK_KHR_shader_subgroup_uniform_control_flow (spec version: 1)
+18:47:14 | 178 >> Vulkan - 71/ VK_KHR_shader_terminate_invocation (spec version: 1)
+18:47:14 | 179 >> Vulkan - 72/ VK_KHR_spirv_1_4 (spec version: 1)
+18:47:14 | 180 >> Vulkan - 73/ VK_KHR_storage_buffer_storage_class (spec version: 1)
+18:47:14 | 181 >> Vulkan - 74/ VK_KHR_swapchain (spec version: 70)
+18:47:14 | 182 >> Vulkan - 75/ VK_KHR_swapchain_mutable_format (spec version: 1)
+18:47:14 | 183 >> Vulkan - 76/ VK_KHR_synchronization2 (spec version: 1)
+18:47:14 | 184 >> Vulkan - 77/ VK_KHR_timeline_semaphore (spec version: 2)
+18:47:14 | 185 >> Vulkan - 78/ VK_KHR_uniform_buffer_standard_layout (spec version: 1)
+18:47:14 | 186 >> Vulkan - 79/ VK_KHR_variable_pointers (spec version: 1)
+18:47:14 | 187 >> Vulkan - 80/ VK_KHR_vertex_attribute_divisor (spec version: 1)
+18:47:14 | 188 >> Vulkan - 81/ VK_KHR_video_decode_av1 (spec version: 1)
+18:47:14 | 189 >> Vulkan - 82/ VK_KHR_video_decode_h264 (spec version: 9)
+18:47:14 | 190 >> Vulkan - 83/ VK_KHR_video_decode_h265 (spec version: 8)
+18:47:14 | 191 >> Vulkan - 84/ VK_KHR_video_decode_queue (spec version: 8)
+18:47:14 | 192 >> Vulkan - 85/ VK_KHR_video_decode_vp9 (spec version: 1)
+18:47:14 | 193 >> Vulkan - 86/ VK_KHR_video_encode_h264 (spec version: 14)
+18:47:14 | 194 >> Vulkan - 87/ VK_KHR_video_encode_h265 (spec version: 14)
+18:47:14 | 195 >> Vulkan - 88/ VK_KHR_video_encode_quantization_map (spec version: 2)
+18:47:14 | 196 >> Vulkan - 89/ VK_KHR_video_encode_queue (spec version: 12)
+18:47:14 | 197 >> Vulkan - 90/ VK_KHR_video_maintenance1 (spec version: 1)
+18:47:14 | 198 >> Vulkan - 91/ VK_KHR_video_maintenance2 (spec version: 1)
+18:47:14 | 199 >> Vulkan - 92/ VK_KHR_video_queue (spec version: 8)
+18:47:14 | 200 >> Vulkan - 93/ VK_KHR_vulkan_memory_model (spec version: 3)
+18:47:14 | 201 >> Vulkan - 94/ VK_KHR_win32_keyed_mutex (spec version: 1)
+18:47:14 | 202 >> Vulkan - 95/ VK_KHR_workgroup_memory_explicit_layout (spec version: 1)
+18:47:14 | 203 >> Vulkan - 96/ VK_KHR_zero_initialize_workgroup_memory (spec version: 1)
+18:47:14 | 204 >> Vulkan - 97/ VK_EXT_4444_formats (spec version: 1)
+18:47:14 | 205 >> Vulkan - 98/ VK_EXT_attachment_feedback_loop_dynamic_state (spec version: 1)
+18:47:14 | 206 >> Vulkan - 99/ VK_EXT_attachment_feedback_loop_layout (spec version: 2)
+18:47:14 | 207 >> Vulkan - 100/ VK_EXT_blend_operation_advanced (spec version: 2)
+18:47:14 | 208 >> Vulkan - 101/ VK_EXT_border_color_swizzle (spec version: 1)
+18:47:14 | 209 >> Vulkan - 102/ VK_EXT_buffer_device_address (spec version: 2)
+18:47:14 | 210 >> Vulkan - 103/ VK_EXT_calibrated_timestamps (spec version: 2)
+18:47:14 | 211 >> Vulkan - 104/ VK_EXT_color_write_enable (spec version: 1)
+18:47:14 | 212 >> Vulkan - 105/ VK_EXT_conditional_rendering (spec version: 2)
+18:47:14 | 213 >> Vulkan - 106/ VK_EXT_conservative_rasterization (spec version: 1)
+18:47:14 | 214 >> Vulkan - 107/ VK_EXT_custom_border_color (spec version: 12)
+18:47:14 | 215 >> Vulkan - 108/ VK_EXT_depth_bias_control (spec version: 1)
+18:47:14 | 216 >> Vulkan - 109/ VK_EXT_depth_clamp_control (spec version: 1)
+18:47:14 | 217 >> Vulkan - 110/ VK_EXT_depth_clamp_zero_one (spec version: 1)
+18:47:14 | 218 >> Vulkan - 111/ VK_EXT_depth_clip_control (spec version: 1)
+18:47:14 | 219 >> Vulkan - 112/ VK_EXT_depth_clip_enable (spec version: 1)
+18:47:14 | 220 >> Vulkan - 113/ VK_EXT_depth_range_unrestricted (spec version: 1)
+18:47:14 | 221 >> Vulkan - 114/ VK_EXT_descriptor_buffer (spec version: 1)
+18:47:14 | 222 >> Vulkan - 115/ VK_EXT_descriptor_indexing (spec version: 2)
+18:47:14 | 223 >> Vulkan - 116/ VK_EXT_device_address_binding_report (spec version: 1)
+18:47:14 | 224 >> Vulkan - 117/ VK_EXT_device_fault (spec version: 2)
+18:47:14 | 225 >> Vulkan - 118/ VK_EXT_device_generated_commands (spec version: 1)
+18:47:14 | 226 >> Vulkan - 119/ VK_EXT_discard_rectangles (spec version: 2)
+18:47:14 | 227 >> Vulkan - 120/ VK_EXT_dynamic_rendering_unused_attachments (spec version: 1)
+18:47:14 | 228 >> Vulkan - 121/ VK_EXT_extended_dynamic_state (spec version: 1)
+18:47:14 | 229 >> Vulkan - 122/ VK_EXT_extended_dynamic_state2 (spec version: 1)
+18:47:14 | 230 >> Vulkan - 123/ VK_EXT_extended_dynamic_state3 (spec version: 2)
+18:47:14 | 231 >> Vulkan - 124/ VK_EXT_external_memory_host (spec version: 1)
+18:47:14 | 232 >> Vulkan - 125/ VK_EXT_fragment_shader_interlock (spec version: 1)
+18:47:14 | 233 >> Vulkan - 126/ VK_EXT_full_screen_exclusive (spec version: 4)
+18:47:14 | 234 >> Vulkan - 127/ VK_EXT_global_priority (spec version: 2)
+18:47:14 | 235 >> Vulkan - 128/ VK_EXT_global_priority_query (spec version: 1)
+18:47:14 | 236 >> Vulkan - 129/ VK_EXT_graphics_pipeline_library (spec version: 1)
+18:47:14 | 237 >> Vulkan - 130/ VK_EXT_hdr_metadata (spec version: 3)
+18:47:14 | 238 >> Vulkan - 131/ VK_EXT_host_image_copy (spec version: 1)
+18:47:14 | 239 >> Vulkan - 132/ VK_EXT_host_query_reset (spec version: 1)
+18:47:14 | 240 >> Vulkan - 133/ VK_EXT_image_2d_view_of_3d (spec version: 1)
+18:47:14 | 241 >> Vulkan - 134/ VK_EXT_image_robustness (spec version: 1)
+18:47:14 | 242 >> Vulkan - 135/ VK_EXT_image_sliced_view_of_3d (spec version: 1)
+18:47:14 | 243 >> Vulkan - 136/ VK_EXT_image_view_min_lod (spec version: 1)
+18:47:14 | 244 >> Vulkan - 137/ VK_EXT_index_type_uint8 (spec version: 1)
+18:47:14 | 245 >> Vulkan - 138/ VK_EXT_inline_uniform_block (spec version: 1)
+18:47:14 | 246 >> Vulkan - 139/ VK_EXT_legacy_vertex_attributes (spec version: 1)
+18:47:14 | 247 >> Vulkan - 140/ VK_EXT_line_rasterization (spec version: 1)
+18:47:14 | 248 >> Vulkan - 141/ VK_EXT_load_store_op_none (spec version: 1)
+18:47:14 | 249 >> Vulkan - 142/ VK_EXT_memory_budget (spec version: 1)
+18:47:14 | 250 >> Vulkan - 143/ VK_EXT_memory_priority (spec version: 1)
+18:47:14 | 251 >> Vulkan - 144/ VK_EXT_mesh_shader (spec version: 1)
+18:47:14 | 252 >> Vulkan - 145/ VK_EXT_multi_draw (spec version: 1)
+18:47:14 | 253 >> Vulkan - 146/ VK_EXT_mutable_descriptor_type (spec version: 1)
+18:47:14 | 254 >> Vulkan - 147/ VK_EXT_nested_command_buffer (spec version: 1)
+18:47:14 | 255 >> Vulkan - 148/ VK_EXT_non_seamless_cube_map (spec version: 1)
+18:47:14 | 256 >> Vulkan - 149/ VK_EXT_pageable_device_local_memory (spec version: 1)
+18:47:14 | 257 >> Vulkan - 150/ VK_EXT_pci_bus_info (spec version: 2)
+18:47:14 | 258 >> Vulkan - 151/ VK_EXT_pipeline_creation_cache_control (spec version: 3)
+18:47:14 | 259 >> Vulkan - 152/ VK_EXT_pipeline_creation_feedback (spec version: 1)
+18:47:14 | 260 >> Vulkan - 153/ VK_EXT_pipeline_robustness (spec version: 1)
+18:47:14 | 261 >> Vulkan - 154/ VK_EXT_post_depth_coverage (spec version: 1)
+18:47:14 | 262 >> Vulkan - 155/ VK_EXT_present_mode_fifo_latest_ready (spec version: 1)
+18:47:14 | 263 >> Vulkan - 156/ VK_EXT_primitive_topology_list_restart (spec version: 1)
+18:47:14 | 264 >> Vulkan - 157/ VK_EXT_primitives_generated_query (spec version: 1)
+18:47:14 | 265 >> Vulkan - 158/ VK_EXT_private_data (spec version: 1)
+18:47:14 | 266 >> Vulkan - 159/ VK_EXT_provoking_vertex (spec version: 1)
+18:47:14 | 267 >> Vulkan - 160/ VK_EXT_queue_family_foreign (spec version: 1)
+18:47:14 | 268 >> Vulkan - 161/ VK_EXT_robustness2 (spec version: 1)
+18:47:14 | 269 >> Vulkan - 162/ VK_EXT_sample_locations (spec version: 1)
+18:47:14 | 270 >> Vulkan - 163/ VK_EXT_sampler_filter_minmax (spec version: 2)
+18:47:14 | 271 >> Vulkan - 164/ VK_EXT_scalar_block_layout (spec version: 1)
+18:47:14 | 272 >> Vulkan - 165/ VK_EXT_separate_stencil_usage (spec version: 1)
+18:47:14 | 273 >> Vulkan - 166/ VK_EXT_shader_atomic_float (spec version: 1)
+18:47:14 | 274 >> Vulkan - 167/ VK_EXT_shader_demote_to_helper_invocation (spec version: 1)
+18:47:14 | 275 >> Vulkan - 168/ VK_EXT_shader_image_atomic_int64 (spec version: 1)
+18:47:14 | 276 >> Vulkan - 169/ VK_EXT_shader_module_identifier (spec version: 1)
+18:47:14 | 277 >> Vulkan - 170/ VK_EXT_shader_object (spec version: 1)
+18:47:14 | 278 >> Vulkan - 171/ VK_EXT_shader_replicated_composites (spec version: 1)
+18:47:14 | 279 >> Vulkan - 172/ VK_EXT_shader_subgroup_ballot (spec version: 1)
+18:47:14 | 280 >> Vulkan - 173/ VK_EXT_shader_subgroup_vote (spec version: 1)
+18:47:14 | 281 >> Vulkan - 174/ VK_EXT_shader_viewport_index_layer (spec version: 1)
+18:47:14 | 282 >> Vulkan - 175/ VK_EXT_subgroup_size_control (spec version: 2)
+18:47:14 | 283 >> Vulkan - 176/ VK_EXT_swapchain_maintenance1 (spec version: 1)
+18:47:14 | 284 >> Vulkan - 177/ VK_EXT_texel_buffer_alignment (spec version: 1)
+18:47:14 | 285 >> Vulkan - 178/ VK_EXT_tooling_info (spec version: 1)
+18:47:14 | 286 >> Vulkan - 179/ VK_EXT_transform_feedback (spec version: 1)
+18:47:14 | 287 >> Vulkan - 180/ VK_EXT_vertex_attribute_divisor (spec version: 3)
+18:47:14 | 288 >> Vulkan - 181/ VK_EXT_vertex_attribute_robustness (spec version: 1)
+18:47:14 | 289 >> Vulkan - 182/ VK_EXT_vertex_input_dynamic_state (spec version: 2)
+18:47:14 | 290 >> Vulkan - 183/ VK_EXT_ycbcr_2plane_444_formats (spec version: 1)
+18:47:14 | 291 >> Vulkan - 184/ VK_EXT_ycbcr_image_arrays (spec version: 1)
+18:47:14 | 292 >> Vulkan - 185/ VK_NV_acquire_winrt_display (spec version: 1)
+18:47:14 | 293 >> Vulkan - 186/ VK_NV_clip_space_w_scaling (spec version: 1)
+18:47:14 | 294 >> Vulkan - 187/ VK_NV_compute_shader_derivatives (spec version: 1)
+18:47:14 | 295 >> Vulkan - 188/ VK_NV_cooperative_matrix (spec version: 1)
+18:47:14 | 296 >> Vulkan - 189/ VK_NV_cooperative_matrix2 (spec version: 1)
+18:47:14 | 297 >> Vulkan - 190/ VK_NV_cooperative_vector (spec version: 4)
+18:47:14 | 298 >> Vulkan - 191/ VK_NV_copy_memory_indirect (spec version: 1)
+18:47:14 | 299 >> Vulkan - 192/ VK_NV_corner_sampled_image (spec version: 2)
+18:47:14 | 300 >> Vulkan - 193/ VK_NV_coverage_reduction_mode (spec version: 1)
+18:47:14 | 301 >> Vulkan - 194/ VK_NV_dedicated_allocation (spec version: 1)
+18:47:14 | 302 >> Vulkan - 195/ VK_NV_dedicated_allocation_image_aliasing (spec version: 1)
+18:47:14 | 303 >> Vulkan - 196/ VK_NV_descriptor_pool_overallocation (spec version: 1)
+18:47:14 | 304 >> Vulkan - 197/ VK_NV_device_diagnostic_checkpoints (spec version: 2)
+18:47:14 | 305 >> Vulkan - 198/ VK_NV_device_diagnostics_config (spec version: 2)
+18:47:14 | 306 >> Vulkan - 199/ VK_NV_device_generated_commands (spec version: 3)
+18:47:14 | 307 >> Vulkan - 200/ VK_NV_device_generated_commands_compute (spec version: 2)
+18:47:14 | 308 >> Vulkan - 201/ VK_NV_disk_cache_utils (spec version: 1)
+18:47:14 | 309 >> Vulkan - 202/ VK_NV_external_compute_queue (spec version: 1)
+18:47:14 | 310 >> Vulkan - 203/ VK_NV_external_memory (spec version: 1)
+18:47:14 | 311 >> Vulkan - 204/ VK_NV_external_memory_win32 (spec version: 1)
+18:47:14 | 312 >> Vulkan - 205/ VK_NV_fill_rectangle (spec version: 1)
+18:47:14 | 313 >> Vulkan - 206/ VK_NV_fragment_coverage_to_color (spec version: 1)
+18:47:14 | 314 >> Vulkan - 207/ VK_NV_fragment_shader_barycentric (spec version: 1)
+18:47:14 | 315 >> Vulkan - 208/ VK_NV_fragment_shading_rate_enums (spec version: 1)
+18:47:14 | 316 >> Vulkan - 209/ VK_NV_framebuffer_mixed_samples (spec version: 1)
+18:47:14 | 317 >> Vulkan - 210/ VK_NV_geometry_shader_passthrough (spec version: 1)
+18:47:14 | 318 >> Vulkan - 211/ VK_NV_inherited_viewport_scissor (spec version: 1)
+18:47:14 | 319 >> Vulkan - 212/ VK_NV_internal_nvpresent (spec version: 1)
+18:47:14 | 320 >> Vulkan - 213/ VK_NV_linear_color_attachment (spec version: 1)
+18:47:14 | 321 >> Vulkan - 214/ VK_NV_low_latency (spec version: 1)
+18:47:14 | 322 >> Vulkan - 215/ VK_NV_low_latency2 (spec version: 2)
+18:47:14 | 323 >> Vulkan - 216/ VK_NV_memory_decompression (spec version: 1)
+18:47:14 | 324 >> Vulkan - 217/ VK_NV_mesh_shader (spec version: 1)
+18:47:14 | 325 >> Vulkan - 218/ VK_NV_present_metering (spec version: 1)
+18:47:14 | 326 >> Vulkan - 219/ VK_NV_raw_access_chains (spec version: 1)
+18:47:14 | 327 >> Vulkan - 220/ VK_NV_representative_fragment_test (spec version: 2)
+18:47:14 | 328 >> Vulkan - 221/ VK_NV_sample_mask_override_coverage (spec version: 1)
+18:47:14 | 329 >> Vulkan - 222/ VK_NV_scissor_exclusive (spec version: 2)
+18:47:14 | 330 >> Vulkan - 223/ VK_NV_shader_atomic_float16_vector (spec version: 1)
+18:47:14 | 331 >> Vulkan - 224/ VK_NV_shader_image_footprint (spec version: 2)
+18:47:14 | 332 >> Vulkan - 225/ VK_NV_shader_sm_builtins (spec version: 1)
+18:47:14 | 333 >> Vulkan - 226/ VK_NV_shader_subgroup_partitioned (spec version: 1)
+18:47:14 | 334 >> Vulkan - 227/ VK_NV_shading_rate_image (spec version: 3)
+18:47:14 | 335 >> Vulkan - 228/ VK_NV_viewport_array2 (spec version: 1)
+18:47:14 | 336 >> Vulkan - 229/ VK_NV_viewport_swizzle (spec version: 1)
+18:47:14 | 337 >> Vulkan - 230/ VK_NV_win32_keyed_mutex (spec version: 2)
+18:47:14 | 338 >> Vulkan - 231/ VK_NVX_multiview_per_view_attributes (spec version: 1)
+18:47:14 | 339 >> Vulkan - 232/ VK_AMD_buffer_marker (spec version: 1)
+18:47:14 | 340 >> Vulkan - 233/ VK_GOOGLE_hlsl_functionality1 (spec version: 1)
+18:47:14 | 341 >> Vulkan - 234/ VK_GOOGLE_user_type (spec version: 1)
+18:47:14 | 342 >> Vulkan - device layers: 2
+18:47:14 | 343 >> Vulkan - 1/ VK_LAYER_NV_optimus (spec version: 4211000)
+18:47:14 | 344 >> Vulkan - 2/ VK_LAYER_NV_present (spec version: 4211000)
+18:47:14 | 345 >> Vulkan - VK_EXT_pci_bus_info:
+18:47:14 | 346 >>        - pciDomain => 0
+18:47:14 | 347 >>        - pciBus => 5
+18:47:14 | 348 >>        - pciDevice => 0
+18:47:14 | 349 >>        - pciFunction => 0
+18:47:14 | 350 >> Vulkan - VK_KHR_driver_properties:
+18:47:14 | 351 >>        - driver name: NVIDIA
+18:47:14 | 352 >>        - driver ID: VK_DRIVER_ID_NVIDIA_PROPRIETARY_KHR (4)
+18:47:14 | 353 >>        - driver conformance version: 1.4.3.1:
+18:47:14 | 354 >>        - driver info: 581.29
+18:47:14 | 355 >> - Device ID string (0): PCI\VEN_10DE&DEV_2504&SUBSYS_263019DA&REV_A1
+18:47:14 | 356 >> - Display device string (0): NVIDIA GeForce RTX 3060
+18:47:14 | 357 >> - Device ID string (1): Root\Parsec\VDA
+18:47:14 | 358 >> - Display device string (1): Parsec Virtual Display Adapter
+18:47:14 | 359 >> Detected graphics cards and GPUs:
+18:47:14 | 360 >> - GPU 1: NVIDIA GeForce RTX 3060 LHR
+18:47:14 | 361 >> ----> DeviceID: 10DE-2504 - SubdeviceID: 19DA-2630 - RevisionID: A1
+18:47:14 | 362 >> ----> Bus ID: 5
+18:47:14 | 363 >> ----> Config: cores:3584, TMUs:112, ROPs:48
+18:47:14 | 364 >> ----> TDP: 170W
+18:47:14 | 365 >> ----> GPU temperature: 56.0°C
+18:47:14 | 366 >> ----> Graphics driver: R581.29
+18:47:14 | 367 >> ----> GPU base clock: 1320 MHz, boost clock: 1777 MHz, memory: 7501 Mhz
+18:47:14 | 368 >> ----> GPU power target: 100 % TDP, min: 58 % TDP, max: 110 % TDP
+18:47:14 | 369 >> ----> GPU brand type: GeForce
+18:47:14 | 370 >> ----> # fan coolers: 2
+18:47:14 | 371 >> ----> # fan cooler 0
+18:47:14 | 372 >> ---->   cooler ID: 1
+18:47:14 | 373 >> ---->   RPM (min/max): 0 / 3079
+18:47:14 | 374 >> ---->   is tach supported: YES
+18:47:14 | 375 >> ----> # fan cooler 1
+18:47:14 | 376 >> ---->   cooler ID: 2
+18:47:14 | 377 >> ---->   RPM (min/max): 0 / 3079
+18:47:14 | 378 >> ---->   is tach supported: YES
+18:47:14 | 379 >> ----> PState 0, GPU clock 420 MHz, memory clock: 7501 MHz, VDDC: 0.000V:
+18:47:14 | 380 >> ----> PState 2, GPU clock 420 MHz, memory clock: 7301 MHz, VDDC: 0.000V:
+18:47:14 | 381 >> ----> PState 3, GPU clock 420 MHz, memory clock: 5001 MHz, VDDC: 0.000V:
+18:47:14 | 382 >> ----> PState 5, GPU clock 420 MHz, memory clock: 810 MHz, VDDC: 0.000V:
+18:47:14 | 383 >> ----> PState 8, GPU clock 420 MHz, memory clock: 405 MHz, VDDC: 0.000V:
+18:47:14 | 384 >> ----> Fan speed: -1% / -1 RPM
+18:47:14 | 385 >> - GPU 2: Parsec Virtual Display Adapter
+18:47:14 | 386 >> ----> DeviceID: 1CEE5-110D5559 - SubdeviceID: 110D5559-110D5559 - RevisionID:  0
+18:47:14 | 387 >> ----> Bus ID: -1
+18:47:14 | 388 >> ----> Config: cores:0, TMUs:0, ROPs:0
+18:47:14 | 389 >> ----> TDP: 0W
+18:47:14 | 390 >> ----> Graphics driver: 0.45.0.0
+18:47:15 | 391 >> Found 1 CUDA-capable devices.
+18:47:15 | 392 >> CUDA device 0 => NVIDIA GeForce RTX 3060
+18:47:15 | 393 >> 	CU_DEVICE_ATTRIBUTE_CLOCK_RATE => 1777000
+18:47:15 | 394 >> 	CU_DEVICE_ATTRIBUTE_MEMORY_CLOCK_RATE => 7501000
+18:47:15 | 395 >> 	CU_DEVICE_ATTRIBUTE_GLOBAL_MEMORY_BUS_WIDTH => 192
+18:47:15 | 396 >> 	CU_DEVICE_ATTRIBUTE_PCI_BUS_ID => 5
+18:47:15 | 397 >> 	CU_DEVICE_ATTRIBUTE_L2_CACHE_SIZE => 2359296
+18:47:15 | 398 >> 	CU_DEVICE_ATTRIBUTE_COMPUTE_CAPABILITY_{MAJOR|MINOR} => 8.6
+18:47:15 | 399 >> 	CU_DEVICE_ATTRIBUTE_MULTIPROCESSOR_COUNT => 28
+18:47:15 | 400 >> 	CU_DEVICE_ATTRIBUTE_ASYNC_ENGINE_COUNT => 1
+18:47:15 | 401 >> 	CU_DEVICE_ATTRIBUTE_TOTAL_CONSTANT_MEMORY => 65536
+18:47:15 | 402 >> 	CU_DEVICE_ATTRIBUTE_MAX_SHARED_MEMORY_PER_BLOCK => 49152
+18:47:15 | 403 >> 	CU_DEVICE_ATTRIBUTE_MAX_SHARED_MEMORY_PER_MULTIPROCESSOR => 102400
+18:47:15 | 404 >> 	CU_DEVICE_ATTRIBUTE_MAX_THREADS_PER_BLOCK => 1024
+18:47:15 | 405 >> 	CU_DEVICE_ATTRIBUTE_WARP_SIZE => 32
+18:47:15 | 406 >> 	CU_DEVICE_ATTRIBUTE_MAX_THREADS_PER_MULTIPROCESSOR => 1536
+18:47:15 | 407 >> 	CU_DEVICE_ATTRIBUTE_MAX_GRID_DIM_{X|Y|Z} => 2147483647 | 65535 | 65535
+18:47:15 | 408 >> 	CU_DEVICE_ATTRIBUTE_MAX_BLOCK_DIM_{X|Y|Z} => 1024 | 1024 | 64
+18:47:16 | 409 >> GPU Caps Viewer startup ok.
+18:47:16 | 410 >> Checking for new version...
+18:47:16 | 411 >> Your version of GPU Caps Viewer is up to date

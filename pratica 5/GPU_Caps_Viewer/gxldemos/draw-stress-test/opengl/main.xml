@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+
+<geexlab>
+	
+  <window name="win3d01" title="OpenGL - Lighting + Texturing - Mesh" 
+          width="1280" height="720" 
+          renderer_type="OpenGL" vsync="0" />
+  
+  
+	<script name="init_scene" run_mode="INIT" filename="init.lua" />
+	
+	
+  
+	<script name="update_scene" run_mode="FRAME" filename="frame.lua" livecoding="1" />
+	
+
+
+
+	<script name="terminate_scene" run_mode="TERMINATE" >
+		<raw_data><![CDATA[	
+
+		]]></raw_data>
+	</script> 
+
+
+
+
+	<script name="resize_scene" run_mode="SIZE" >
+		<raw_data><![CDATA[	
+winW, winH = gh_window.getsize(0)
+-- print("resize_scene - W=" .. winW .. " - H=" .. winH)
+
+local aspect = winW / winH
+gh_camera.update_persp(camera, camera_params.fov, aspect, camera_params.znear, camera_params.zfar)
+gh_camera.set_viewport(camera, 0, 0, winW, winH)
+
+		]]></raw_data>
+	</script> 
+
+
+
+
+
+  
+  <gpu_program name="gpu_prog" >
+    <raw_data_vs><![CDATA[	 
+#version 150
+in vec4 gxl3d_Position;
+in vec4 gxl3d_Normal; 
+in vec4 gxl3d_TexCoord0;
+out vec4 Vertex_UV;
+out vec4 Vertex_Normal;
+out vec4 Vertex_LightDir;
+out vec4 Vertex_EyeVec;
+uniform mat4 gxl3d_ModelViewProjectionMatrix; // Automatically passed by GeeXLab
+uniform mat4 gxl3d_ModelViewMatrix; // Automatically passed by GeeXLab
+uniform mat4 gxl3d_ViewMatrix; // Automatically passed by GeeXLab
+//uniform vec4 light_position;
+uniform vec4 uv_tiling;
+void main()
+{
+  vec4 light_position = vec4(0.0, 50.0, 50.0, 1.0);
+  gl_Position = gxl3d_ModelViewProjectionMatrix * gxl3d_Position;
+  Vertex_Normal = gxl3d_ModelViewMatrix  * vec4(gxl3d_Normal.xyz, 0);
+  vec4 view_vertex = gxl3d_ModelViewMatrix * gxl3d_Position;
+  vec4 LP = gxl3d_ViewMatrix * light_position;
+  Vertex_LightDir = LP - view_vertex;
+  Vertex_EyeVec = -view_vertex;
+  Vertex_UV = gxl3d_TexCoord0 * uv_tiling;
+}
+  ]]></raw_data_vs>
+    <raw_data_ps><![CDATA[	 
+#version 150
+in vec4 Vertex_UV;
+in vec4 Vertex_Normal;
+in vec4 Vertex_LightDir;
+in vec4 Vertex_EyeVec;
+uniform sampler2D tex0;
+out vec4 FragColor;
+void main()
+{
+  vec2 uv = Vertex_UV.xy;
+  vec4 c0 = texture(tex0,uv);
+
+  vec4 N = normalize(Vertex_Normal);
+  vec4 L = normalize(Vertex_LightDir);
+
+  vec4 la0 = vec4(0.2, 0.2, 0.2, 1);
+  vec4 ld0 = vec4(0.9, 0.85, 0.8, 1);
+  vec4 ls0 = vec4(0.9, 0.9, 0.9, 1);
+  vec4 mA = vec4(0.8, 0.8, 0.8, 1);
+  vec4 mD = vec4(0.9, 0.9, 0.9, 1);
+  vec4 mS = vec4(0.9, 0.9, 0.9, 1);
+  float mSpecExp = 60.0;
+  
+  vec3 fc = vec3(0.0, 0.0, 0.0);
+  
+  fc += (la0.rgb * mA.rgb) * c0.rgb;
+  float lambert = dot(N,L);
+  if (lambert > 0)
+  {
+    fc += ld0.rgb * mD.rgb * lambert * c0.rgb;
+    
+    vec4 E = normalize(Vertex_EyeVec);
+    vec4 R = reflect(-L, N);
+    float specular = pow( max(dot(R, E), 0.0), mSpecExp);
+    fc += ls0.rgb * mS.rgb * specular;	
+    
+  }
+  FragColor = vec4(fc, 1.0);
+}
+    ]]></raw_data_ps>
+  </gpu_program>
+  
+  
+  
+  
+</geexlab>

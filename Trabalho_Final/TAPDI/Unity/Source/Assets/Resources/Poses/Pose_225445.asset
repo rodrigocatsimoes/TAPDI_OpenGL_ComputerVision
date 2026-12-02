@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d72d2f91877236949b7e01fae14f263e, type: 3}
+  m_Name: Pose_225445
+  m_EditorClassIdentifier: Assembly-CSharp::PoseData
+  poseName: Pose_225445
+  relativeDirections:
+  - {x: -0.0035281084, y: 0.99999374, z: 0}
+  - {x: 0.9377489, y: 0.34731394, z: 0}
+  - {x: 0.55619746, y: 0.8310501, z: 0}
+  - {x: 0.3140013, y: 0.9494226, z: 0}
+  - {x: -1, y: 0, z: 0}
+  - {x: -0.5639616, y: 0.825801, z: 0}
+  - {x: -0.25539112, y: 0.96683776, z: 0}
+  - {x: 0.2490411, y: -0.96849287, z: 0}
+  - {x: 0.4115861, y: -0.9113708, z: 0}
+  - {x: -0.93774885, y: -0.3473142, z: 0}
+  - {x: -0.28547654, y: -0.9583857, z: 0}
+  - {x: -0.62833714, y: -0.7779411, z: 0}
+  - {x: 0.9673723, y: -0.25335938, z: 0}
+  lengthRatios:
+  - 0.75610244
+  - 0.6855326
+  - 0.7233079
+  - 1.0532713
+  - 1
+  - 0.71467745
+  - 0.9718406
+  - 0.915987
+  - 0.4049368
+  - 0.34689578
+  - 0.82867455
+  - 0.79575104
+  - 0.5947477
+  rootHeight: 0.942

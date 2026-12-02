@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+
+
+<!--
+First real Vulkan demo that draws something: a triangle.
+This demo shows how to:
+- create and use commands buffers.
+- create and use GPU buffers that provide data to shaders.
+- create and use descriptor sets.
+- create and use pipeline objects.
+- create and use SPIR-V shaders.
+
+This Vulkan demo builds the command buffer once in the INIT script and executes it in 
+the FRAME script. The command buffer is rebuilt if the size of the window changes.
+
+There is one command buffer for each swapchain image.
+-->
+
+
+<geexlab>
+	
+  <window name="win3d01" title="VkTriangle of Death (v2)" 
+          width="800" height="600" resizable="1" menubar="1" 
+          vsync="0" renderer_type="Vulkan2" gpu_index="0" />
+  
+  <script name="init_scene" run_mode="INIT" filename="init.lua" />
+
+	<script name="update_scene" run_mode="FRAME" filename="frame.lua" livecoding="0" />
+	
+	<script name="terminate_scene" run_mode="TERMINATE" filename="terminate.lua" />
+
+	<script name="resize_scene" run_mode="SIZE" filename="size.lua" />
+  
+</geexlab>
